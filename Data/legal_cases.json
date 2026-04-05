@@ -1,0 +1,111 @@
+[
+  {
+    "case_id": "CASE001",
+    "case_name": "Tony Enterprises vs Reserve Bank of India",
+    "court": "Kerala High Court",
+    "year": "2019",
+    "crime_type": ["SIM Swap Fraud", "Identity Theft", "Banking Fraud"],
+    "summary": "Fraudsters obtained duplicate SIM cards using fake identity, intercepted OTPs, and transferred money from victims' bank accounts via online banking.",
+    "facts": [
+      "Victims' registered mobile numbers were disabled",
+      "Duplicate SIM cards were issued fraudulently",
+      "OTP authentication was bypassed",
+      "Large amounts were transferred from bank accounts"
+    ],
+    "modus_operandi": [
+      "Collect victim personal details",
+      "Request duplicate SIM using fake identity",
+      "Deactivate original SIM",
+      "Receive OTPs on duplicate SIM",
+      "Access bank account",
+      "Transfer funds to multiple accounts"
+    ],
+    "sections": ["66C", "66D", "43"],
+    "legal_principles": [
+      "SIM swap fraud is a form of identity theft",
+      "Unauthorized access to bank accounts constitutes cyber fraud",
+      "OTP-based authentication can be exploited"
+    ],
+    "evidence_used": [
+      "Bank transaction logs",
+      "Telecom SIM issuance records",
+      "IP address tracking",
+      "Police investigation reports"
+    ],
+    "judgment_outcome": "Court recognized SIM swap fraud as identity theft and cyber fraud. Liability and responsibility issues between banks and customers were examined.",
+    "keywords": [
+      "sim swap",
+      "otp fraud",
+      "bank fraud",
+      "identity theft",
+      "online banking hack"
+    ],
+    "ai_usage": {
+      "when_to_use": [
+        "user reports OTP fraud",
+        "user lost money via SIM issue",
+        "bank account hacked"
+      ],
+      "response_hint": "Explain SIM swap mechanism and relate to identity theft under IT Act"
+    }
+  },
+  {
+    "case_id": "CASE002",
+    "case_name": "CBI vs Sunil Yadav",
+    "court": "CBI Court, Delhi",
+    "year": "2025",
+    "crime_type": ["Corruption", "Bribery", "Cyber Crime Investigation Misuse"],
+    "summary": "Cyber police officials demanded and accepted bribes from a complainant under the pretext of handling a cyber fraud case. A trap operation was conducted by CBI to catch them.",
+    "facts": [
+      "Police officials demanded bribe for settling cyber complaint",
+      "Complainant reported matter to CBI",
+      "Trap operation conducted",
+      "Accused caught with marked currency notes",
+      "Voice recordings and digital evidence collected"
+    ],
+    "modus_operandi": [
+      "Threaten complainant with legal action",
+      "Demand illegal money for settlement",
+      "Coordinate payment meeting",
+      "Accept bribe in cash"
+    ],
+    "sections": ["IPC 120B", "Prevention of Corruption Act Section 7"],
+    "legal_principles": [
+      "Demanding bribe is a punishable offence",
+      "Trap proceedings are valid evidence",
+      "Digital recordings can be used as proof"
+    ],
+    "evidence_used": [
+      "Audio recordings (DVR)",
+      "Marked currency notes",
+      "Hand wash chemical test (phenolphthalein)",
+      "Call Detail Records (CDR)",
+      "Mobile phone seizure",
+      "Witness testimony"
+    ],
+    "investigation_process": [
+      "Complaint filed with CBI",
+      "Verification conducted",
+      "Trap team formed",
+      "Marked money used",
+      "Accused caught red-handed",
+      "Digital evidence sealed and analyzed"
+    ],
+    "judgment_outcome": "CBI established bribery through trap evidence and digital proof. Legal proceedings continued based on collected evidence.",
+    "keywords": [
+      "cyber police corruption",
+      "bribery",
+      "trap case",
+      "cbi investigation",
+      "digital evidence"
+    ],
+    "ai_usage": {
+      "when_to_use": [
+        "user asks about police corruption",
+        "user asks how cyber crime is investigated",
+        "user asks about evidence in cyber cases"
+      ],
+      "response_hint": "Explain investigation process and importance of digital evidence"
+    }
+  }
+]

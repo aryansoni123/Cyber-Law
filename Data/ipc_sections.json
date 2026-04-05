@@ -1,0 +1,74 @@
+[
+  {
+    "Section": "378",
+    "Title": "Theft",
+    "Description": "Dishonestly taking movable property out of possession without consent.",
+    "Punishment": "Up to 3 years imprisonment or fine or both",
+    "Keywords": ["theft", "stealing", "data theft"],
+    "severity": "medium"
+  },
+  {
+    "Section": "403",
+    "Title": "Dishonest Misappropriation",
+    "Description": "Dishonestly misappropriating property for own use.",
+    "Punishment": "Up to 2 years imprisonment or fine or both",
+    "Keywords": ["misuse", "unauthorized use"],
+    "severity": "medium"
+  },
+  {
+    "Section": "415",
+    "Title": "Cheating",
+    "Description": "Deceiving a person to deliver property or consent.",
+    "Punishment": "Defined under Section 417/420",
+    "Keywords": ["cheating", "fraud"],
+    "severity": "high"
+  },
+  {
+    "Section": "420",
+    "Title": "Cheating and dishonestly inducing delivery of property",
+    "Description": "Fraudulently inducing someone to transfer money or property.",
+    "Punishment": "Up to 7 years imprisonment + fine",
+    "Keywords": ["fraud", "scam", "money loss"],
+    "severity": "high"
+  },
+  {
+    "Section": "463",
+    "Title": "Forgery",
+    "Description": "Making false documents or electronic records.",
+    "Punishment": "Punishment defined under 465–471",
+    "Keywords": ["forgery", "fake document"],
+    "severity": "high"
+  },
+  {
+    "Section": "471",
+    "Title": "Using forged document",
+    "Description": "Using forged electronic record as genuine.",
+    "Punishment": "Same as forgery",
+    "Keywords": ["fake document use"],
+    "severity": "high"
+  },
+  {
+    "Section": "499",
+    "Title": "Defamation",
+    "Description": "Harming reputation by false statements.",
+    "Punishment": "Up to 2 years imprisonment or fine or both",
+    "Keywords": ["defamation", "online rumors"],
+    "severity": "medium"
+  },
+  {
+    "Section": "503",
+    "Title": "Criminal Intimidation",
+    "Description": "Threatening a person with injury to reputation or property.",
+    "Punishment": "Defined under 506",
+    "Keywords": ["threat", "blackmail"],
+    "severity": "high"
+  },
+  {
+    "Section": "506",
+    "Title": "Punishment for Criminal Intimidation",
+    "Description": "Punishment for threats or intimidation.",
+    "Punishment": "Up to 2 years or more depending on severity",
+    "Keywords": ["threat punishment"],
+    "severity": "high"
+  }
+]

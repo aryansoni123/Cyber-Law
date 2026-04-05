@@ -1,0 +1,121 @@
+[
+  {
+    "Section": "43",
+    "Title": "Damage to Computer Systems",
+    "Description": "Covers unauthorized access, data theft, virus introduction, disruption, denial of access, and damage to computer systems or networks.",
+    "Punishment": "Liable to pay compensation (civil liability) to affected person.",
+    "Keywords": ["unauthorized access", "data theft", "virus", "hacking", "damage", "DoS attack", "cyber damage"]
+  },
+  {
+    "Section": "43A",
+    "Title": "Failure to Protect Data",
+    "Description": "Applies to companies handling sensitive personal data who fail to implement reasonable security practices, leading to data breach or loss.",
+    "Punishment": "Compensation to affected person for negligence.",
+    "Keywords": ["data breach", "privacy", "company liability", "data protection", "negligence"]
+  },
+  {
+    "Section": "65",
+    "Title": "Tampering with Computer Source Documents",
+    "Description": "Knowingly concealing, destroying, or altering computer source code required by law.",
+    "Punishment": "Up to 3 years imprisonment or fine up to ₹2 lakh or both.",
+    "Keywords": ["source code", "tampering", "code manipulation", "illegal modification"]
+  },
+  {
+    "Section": "66",
+    "Title": "Computer Related Offences",
+    "Description": "If any act under Section 43 is done dishonestly or fraudulently, it becomes a criminal offence.",
+    "Punishment": "Up to 3 years imprisonment or fine up to ₹5 lakh or both.",
+    "Keywords": ["hacking", "fraud", "unauthorized access", "cyber crime"]
+  },
+  {
+    "Section": "66B",
+    "Title": "Receiving Stolen Computer Resource",
+    "Description": "Dishonestly receiving stolen computer resource or communication device.",
+    "Punishment": "Up to 3 years imprisonment or fine up to ₹1 lakh or both.",
+    "Keywords": ["stolen device", "illegal possession", "cyber theft"]
+  },
+  {
+    "Section": "66C",
+    "Title": "Identity Theft",
+    "Description": "Fraudulent use of another person's digital signature, password, or unique identity.",
+    "Punishment": "Up to 3 years imprisonment and fine up to ₹1 lakh.",
+    "Keywords": ["identity theft", "password misuse", "impersonation", "credentials"]
+  },
+  {
+    "Section": "66D",
+    "Title": "Cheating by Personation (Online Fraud)",
+    "Description": "Cheating someone using fake identity via computer resources (e.g., phishing, scams).",
+    "Punishment": "Up to 3 years imprisonment and fine up to ₹1 lakh.",
+    "Keywords": ["online fraud", "scam", "phishing", "fake identity", "impersonation"]
+  },
+  {
+    "Section": "66E",
+    "Title": "Violation of Privacy",
+    "Description": "Capturing, publishing, or transmitting images of private areas without consent.",
+    "Punishment": "Up to 3 years imprisonment or fine up to ₹2 lakh or both.",
+    "Keywords": ["privacy violation", "hidden camera", "intimate images", "unauthorized recording"]
+  },
+  {
+    "Section": "66F",
+    "Title": "Cyber Terrorism",
+    "Description": "Acts intended to threaten sovereignty, integrity, or security of India using computer resources.",
+    "Punishment": "Imprisonment for life.",
+    "Keywords": ["cyber terrorism", "national security", "critical systems attack", "terror cyber attack"]
+  },
+  {
+    "Section": "67",
+    "Title": "Obscene Content in Electronic Form",
+    "Description": "Publishing or transmitting obscene material electronically.",
+    "Punishment": "First: Up to 3 years + ₹5 lakh fine; Subsequent: Up to 5 years + ₹10 lakh fine.",
+    "Keywords": ["obscene content", "pornography", "illegal content", "online publishing"]
+  },
+  {
+    "Section": "67A",
+    "Title": "Sexually Explicit Content",
+    "Description": "Publishing or transmitting sexually explicit material.",
+    "Punishment": "First: Up to 5 years + ₹10 lakh fine; Subsequent: Up to 7 years + ₹10 lakh fine.",
+    "Keywords": ["explicit content", "adult material", "sexual content"]
+  },
+  {
+    "Section": "67B",
+    "Title": "Child Pornography",
+    "Description": "Publishing or transmitting content involving children in sexual acts.",
+    "Punishment": "First: Up to 5 years + ₹10 lakh fine; Subsequent: Up to 7 years + ₹10 lakh fine.",
+    "Keywords": ["child abuse", "child porn", "illegal content", "minor exploitation"]
+  },
+  {
+    "Section": "69",
+    "Title": "Government Surveillance Powers",
+    "Description": "Government can intercept, monitor, or decrypt information for security purposes.",
+    "Punishment": "Failure to assist: Up to 7 years imprisonment.",
+    "Keywords": ["surveillance", "interception", "government monitoring", "decryption"]
+  },
+  {
+    "Section": "69A",
+    "Title": "Blocking of Websites",
+    "Description": "Government power to block public access to information (e.g., banning apps/websites).",
+    "Punishment": "Non-compliance may lead to legal action.",
+    "Keywords": ["website blocking", "ban", "content restriction", "internet control"]
+  },
+  {
+    "Section": "72",
+    "Title": "Breach of Confidentiality",
+    "Description": "Unauthorized disclosure of information obtained through lawful access.",
+    "Punishment": "Up to 2 years imprisonment or fine up to ₹1 lakh or both.",
+    "Keywords": ["confidentiality breach", "data leak", "privacy violation"]
+  },
+  {
+    "Section": "72A",
+    "Title": "Disclosure in Breach of Contract",
+    "Description": "Disclosure of personal information in breach of lawful contract for wrongful gain.",
+    "Punishment": "Up to 3 years imprisonment or fine up to ₹5 lakh or both.",
+    "Keywords": ["data misuse", "contract breach", "information leak"]
+  },
+  {
+    "Section": "79",
+    "Title": "Intermediary Liability",
+    "Description": "Provides safe harbor to intermediaries (like platforms) if due diligence is followed.",
+    "Punishment": "Loss of protection if rules not followed.",
+    "Keywords": ["intermediary", "platform liability", "safe harbor", "social media"]
+  }
+]

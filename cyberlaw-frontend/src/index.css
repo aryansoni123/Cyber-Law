@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text-main font-sans antialiased overflow-hidden;
+  }
+}
+
+@layer components {
+  /* Light Glassmorphism utility */
+  .glass {
+    @apply bg-white/60 backdrop-blur-xl border border-border shadow-sm rounded-2xl;
+  }
+  
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-2xl border border-border shadow-lg rounded-3xl;
+  }
+  
+  .glass-input {
+    @apply bg-black/5 border border-black/5 rounded-xl focus:outline-none focus:border-accent/40 focus:ring-2 focus:ring-accent/20 focus:bg-white transition-all duration-300 backdrop-blur-md;
+  }
+  
+  /* Scrollbar customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-black/10 rounded-full hover:bg-black/20 transition-all;
+  }
+}
+
+/* Markdown Styles for Light Mode */
+.prose {
+  @apply text-text-main leading-relaxed text-sm lg:text-base;
+}
+
+.prose p {
+  @apply mb-4;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  @apply text-black font-bold mt-6 mb-3;
+}
+
+.prose h1 { @apply text-2xl; }
+.prose h2 { @apply text-xl; }
+.prose h3 { @apply text-lg; }
+
+.prose ul {
+  @apply list-disc list-inside mb-4 space-y-1;
+}
+
+.prose ol {
+  @apply list-decimal list-inside mb-4 space-y-1;
+}
+
+.prose strong {
+  @apply text-black font-semibold;
+}
+
+.prose code {
+  @apply bg-accent/10 px-1.5 py-0.5 rounded text-accent-hover text-sm font-mono border border-accent/20;
+}
+
+.prose pre {
+  @apply bg-gray-50 border border-border p-4 rounded-xl overflow-x-auto mb-4;
+}
+
+.prose pre code {
+  @apply bg-transparent p-0 border-none text-text-main;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-accent pl-4 italic text-text-muted my-4 bg-accent/5 py-2 rounded-r-lg;
+}
