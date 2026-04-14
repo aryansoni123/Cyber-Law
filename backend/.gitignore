@@ -1,0 +1,55 @@
+# Environment
+.env
+*.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+clg/
+
+# Database and vector store (runtime data — do not commit)
+chroma_db/
+cyberlaw_logs.db
+*.db
+
+# Processed data
+data/processed/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.pytest_cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Model caches (HuggingFace models — large files)
+~/.cache/huggingface/
+.cache/
+
+# Uploaded PDFs
+data/raw/uploads/

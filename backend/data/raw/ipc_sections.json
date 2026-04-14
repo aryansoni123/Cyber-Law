@@ -1,0 +1,74 @@
+[
+  {
+    "section": "IPC 419",
+    "title": "Punishment for cheating by personation",
+    "description": "Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. Often applied alongside Section 66D of the IT Act in cyber fraud cases.",
+    "punishment": "Imprisonment up to 3 years, or fine, or both.",
+    "keywords": ["cheating", "personation", "impersonation", "fraud", "identity"],
+    "intent": "identity_theft",
+    "severity": "high"
+  },
+  {
+    "section": "IPC 420",
+    "title": "Cheating and dishonestly inducing delivery of property",
+    "description": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security. Frequently cited in online financial fraud cases.",
+    "punishment": "Imprisonment up to 7 years and fine.",
+    "keywords": ["cheating", "fraud", "property", "deceive", "online fraud", "financial"],
+    "intent": "financial_fraud",
+    "severity": "high"
+  },
+  {
+    "section": "IPC 463",
+    "title": "Forgery",
+    "description": "Whoever makes any false document or false electronic record or part of a document or electronic record, with intent to cause damage or injury to the public or to any person, or to support any claim or title, or to cause any person to part with property, or to enter into any express or implied contract, or with intent to commit fraud or that fraud may be committed.",
+    "punishment": "Imprisonment up to 2 years, or fine, or both.",
+    "keywords": ["forgery", "false document", "electronic record", "fraud"],
+    "intent": "document_fraud",
+    "severity": "high"
+  },
+  {
+    "section": "IPC 499",
+    "title": "Defamation",
+    "description": "Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, is said, except in the cases hereinafter excepted, to defame that person. Applicable to online defamation and social media posts.",
+    "punishment": "Imprisonment up to 2 years, or fine, or both.",
+    "keywords": ["defamation", "reputation", "online defamation", "social media", "imputation"],
+    "intent": "defamation",
+    "severity": "medium"
+  },
+  {
+    "section": "IPC 500",
+    "title": "Punishment for Defamation",
+    "description": "Whoever defames another shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both. Read with Section 499 for online defamation cases.",
+    "punishment": "Imprisonment up to 2 years, or fine, or both.",
+    "keywords": ["defamation punishment", "online", "social media", "false statement"],
+    "intent": "defamation",
+    "severity": "medium"
+  },
+  {
+    "section": "IPC 503",
+    "title": "Criminal intimidation",
+    "description": "Whoever threatens another with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation. Widely applied in cyberstalking and online threat cases.",
+    "punishment": "Imprisonment up to 2 years, or fine, or both. Up to 7 years if threat is to cause death or grievous hurt.",
+    "keywords": ["criminal intimidation", "threat", "online threat", "cyberstalking", "harassment"],
+    "intent": "cyberbullying",
+    "severity": "high"
+  },
+  {
+    "section": "IPC 506",
+    "title": "Punishment for criminal intimidation",
+    "description": "Whoever commits the offence of criminal intimidation shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. If the threat be to cause death or grievous hurt, or to cause destruction of any property by fire, or to cause an offence punishable with death or imprisonment for life, or with imprisonment for a term which may extend to seven years.",
+    "punishment": "General: Imprisonment up to 2 years. Aggravated: Imprisonment up to 7 years, or fine, or both.",
+    "keywords": ["criminal intimidation", "threat", "death threat", "online"],
+    "intent": "cyberbullying",
+    "severity": "high"
+  },
+  {
+    "section": "IPC 354D",
+    "title": "Stalking",
+    "description": "Any man who follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman; or monitors the use by a woman of the internet, email or any other form of electronic communication, commits the offence of stalking. Directly applicable to cyberstalking cases.",
+    "punishment": "First conviction: Imprisonment up to 3 years and fine. Subsequent conviction: Imprisonment up to 5 years and fine.",
+    "keywords": ["stalking", "cyberstalking", "monitoring", "internet", "electronic communication", "woman"],
+    "intent": "cyberstalking",
+    "severity": "high"
+  }
+]

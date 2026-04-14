@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "SHREYA_SINGHAL_2015",
+    "title": "Shreya Singhal v. Union of India (2015)",
+    "facts": "Petitioner Shreya Singhal challenged Section 66A of the IT Act, 2000, arguing it was unconstitutionally vague and violated Article 19(1)(a) (freedom of speech). The section had been used to arrest individuals for Facebook posts and other online expression deemed 'offensive' by authorities.",
+    "judgment": "The Supreme Court of India struck down Section 66A of the IT Act in its entirety as unconstitutional, holding that the terms 'grossly offensive', 'menacing' and 'causing annoyance' were vague and overbroad, and that the section failed the test of reasonable restrictions under Article 19(2) of the Constitution.",
+    "is_real_case": true,
+    "applicable_sections": ["66A"],
+    "primary_section": "66A",
+    "keywords": ["Section 66A", "freedom of speech", "unconstitutional", "Supreme Court", "online expression", "struck down"],
+    "intent": "cyberbullying",
+    "severity": "high",
+    "court": "Supreme Court of India",
+    "year": 2015
+  },
+  {
+    "case_id": "AVNISH_BAJAJ_2008",
+    "title": "State (NCT of Delhi) v. Navjot Sandhu (2005) — Bazee.com Case",
+    "facts": "Avnish Bajaj, CEO of Baazee.com (now eBay India), was arrested when an obscene MMS clip was listed and sold on his platform without his knowledge. The case raised questions about intermediary liability for user-uploaded content under the IT Act.",
+    "judgment": "The Delhi High Court granted bail. The case led to significant debate and eventual amendment of the IT Act in 2008 introducing Section 79 (safe harbour for intermediaries) requiring knowledge and inaction as prerequisites for liability. Bajaj was eventually discharged.",
+    "is_real_case": true,
+    "applicable_sections": ["67", "79"],
+    "primary_section": "67",
+    "keywords": ["intermediary liability", "safe harbour", "obscene content", "MMS", "e-commerce", "Section 79"],
+    "intent": "obscene_content",
+    "severity": "high",
+    "court": "Delhi High Court",
+    "year": 2005
+  },
+  {
+    "case_id": "NASSCOM_AJAY_SURI_2011",
+    "title": "NASSCOM v. Ajay Suri — Data Theft Conviction",
+    "facts": "An employee of a software firm downloaded and sold confidential client data including source code and business data to a competitor before resigning. He accessed the data without authorisation after his notice period, using his still-active credentials.",
+    "judgment": "Convicted under Section 43 and Section 66 of the IT Act for unauthorised access and data theft. Sentenced to imprisonment and ordered to pay compensation. Landmark case establishing that data theft by insiders is punishable under the IT Act.",
+    "is_real_case": true,
+    "applicable_sections": ["43", "66"],
+    "primary_section": "66",
+    "keywords": ["data theft", "insider threat", "unauthorised access", "employee", "confidential data"],
+    "intent": "data_theft",
+    "severity": "high",
+    "court": "Additional Sessions Court",
+    "year": 2011
+  },
+  {
+    "case_id": "SCENARIO_PHISHING_001",
+    "title": "Bank Phishing Website Scenario",
+    "facts": "A victim receives an SMS claiming their bank account will be blocked. The SMS contains a link to a fake website that exactly mimics their bank's login page. The victim enters credentials which are then used to transfer funds from their account.",
+    "judgment": "In such scenarios, the accused would face charges under Section 66C (identity theft), Section 66D (cheating by personation), IPC 420 (cheating), and potentially Section 43 (unauthorised access). Victims should immediately report to their bank and file an FIR at their local cybercell.",
+    "is_real_case": false,
+    "applicable_sections": ["66C", "66D", "43"],
+    "primary_section": "66D",
+    "keywords": ["phishing", "fake website", "bank fraud", "credentials", "SMS fraud", "OTP fraud"],
+    "intent": "financial_fraud",
+    "severity": "high"
+  },
+  {
+    "case_id": "SCENARIO_CYBERSTALKING_001",
+    "title": "Social Media Cyberstalking Scenario",
+    "facts": "A victim is repeatedly messaged and followed online by an individual who also monitors their social media activity, creates fake profiles using the victim's photographs, and sends threatening messages. The victim has blocked the individual multiple times but they create new accounts.",
+    "judgment": "This scenario invokes Section 354D IPC (stalking), Section 66C IT Act (identity theft for fake profiles), Section 66E (privacy violation for using photographs without consent), and IPC 503/506 (criminal intimidation for threats). Victim should document all evidence, report to cybercell, and seek a restraining order.",
+    "is_real_case": false,
+    "applicable_sections": ["354D", "66C", "66E", "503"],
+    "primary_section": "354D",
+    "keywords": ["cyberstalking", "fake profile", "harassment", "social media", "threatening messages"],
+    "intent": "cyberstalking",
+    "severity": "high"
+  },
+  {
+    "case_id": "SCENARIO_RANSOMWARE_001",
+    "title": "Ransomware Attack on Business Scenario",
+    "facts": "A small business owner finds all their computer files encrypted. A message demands payment in cryptocurrency to restore access. Investigation reveals an employee clicked a malicious email attachment that installed ransomware across the company network.",
+    "judgment": "Applicable sections include Section 43 (damage to computer system), Section 66 (computer-related offences), and Section 66F if national security infrastructure is impacted. Additionally, IPC 384 (extortion) applies. Businesses should not pay ransom, preserve evidence, isolate affected systems, and report to CERT-In and local cybercell.",
+    "is_real_case": false,
+    "applicable_sections": ["43", "66", "66F"],
+    "primary_section": "43",
+    "keywords": ["ransomware", "malware", "encryption", "extortion", "cryptocurrency", "CERT-In"],
+    "intent": "malware_attack",
+    "severity": "critical"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "intent_label": "identity_theft",
+    "description": "User is asking about someone stealing their identity, credentials, passwords, or using their personal information fraudulently online.",
+    "example_queries": [
+      "someone stole my password",
+      "my account was hacked",
+      "someone is using my identity online",
+      "someone created a fake profile with my name",
+      "my Aadhaar details were leaked",
+      "identity fraud India",
+      "someone is impersonating me on the internet"
+    ],
+    "keywords": ["identity", "password", "account", "fraud", "impersonation", "fake profile", "Aadhaar"]
+  },
+  {
+    "intent_label": "financial_fraud",
+    "description": "User is asking about online financial scams, phishing, UPI fraud, banking fraud, or cheating involving money.",
+    "example_queries": [
+      "I got scammed online",
+      "someone stole money from my bank account",
+      "I fell for a phishing scam",
+      "UPI fraud happened to me",
+      "fake website stole my card details",
+      "online investment fraud",
+      "I was cheated by an online seller",
+      "OTP fraud bank account"
+    ],
+    "keywords": ["fraud", "scam", "bank", "money", "phishing", "UPI", "card", "cheated", "OTP"]
+  },
+  {
+    "intent_label": "cyberbullying",
+    "description": "User is asking about online harassment, trolling, threatening messages, abusive content, or cyberbullying.",
+    "example_queries": [
+      "I am being harassed online",
+      "someone is sending me threatening messages on WhatsApp",
+      "I am being trolled on social media",
+      "someone is bullying me on Instagram",
+      "abusive messages on Facebook",
+      "online abuse what can I do",
+      "hateful comments against me"
+    ],
+    "keywords": ["harassment", "threat", "bully", "abusive", "message", "trolling", "hate", "WhatsApp"]
+  },
+  {
+    "intent_label": "cyberstalking",
+    "description": "User is asking about someone following them online, monitoring their activities, repeatedly contacting them despite refusal, or tracking their location.",
+    "example_queries": [
+      "someone is stalking me online",
+      "my ex is monitoring my social media",
+      "someone keeps messaging me even after I blocked them",
+      "I think someone installed spyware on my phone",
+      "someone is tracking my location without consent",
+      "cyberstalking what to do"
+    ],
+    "keywords": ["stalking", "monitoring", "tracking", "location", "spyware", "follow", "watching"]
+  },
+  {
+    "intent_label": "privacy_violation",
+    "description": "User is asking about non-consensual sharing of private images/videos, voyeurism, data breach, or unauthorised disclosure of personal information.",
+    "example_queries": [
+      "someone shared my private photos without consent",
+      "my intimate video was leaked online",
+      "revenge porn law India",
+      "someone is sharing my personal data",
+      "my photos are being misused",
+      "non consensual image sharing India",
+      "my data was breached"
+    ],
+    "keywords": ["private photo", "intimate", "non-consensual", "leaked", "revenge porn", "data breach", "personal data"]
+  },
+  {
+    "intent_label": "unauthorized_access",
+    "description": "User is asking about someone hacking into their accounts, devices, or systems without permission.",
+    "example_queries": [
+      "my computer was hacked",
+      "someone broke into my email account",
+      "unauthorized access to my server",
+      "hacker accessed my business systems",
+      "someone logged into my account from another location",
+      "my website was defaced"
+    ],
+    "keywords": ["hacked", "hack", "unauthorized", "access", "server", "system", "intrusion", "breach"]
+  },
+  {
+    "intent_label": "data_theft",
+    "description": "User is asking about someone stealing their confidential data, business data, trade secrets, or sensitive files.",
+    "example_queries": [
+      "employee stole company data",
+      "someone copied my confidential files",
+      "data theft from my organisation",
+      "trade secret stolen by competitor",
+      "someone exfiltrated our customer database"
+    ],
+    "keywords": ["data theft", "confidential", "stolen data", "trade secret", "employee", "database"]
+  },
+  {
+    "intent_label": "malware_attack",
+    "description": "User is asking about ransomware, viruses, spyware, or other malicious software attacking their devices or systems.",
+    "example_queries": [
+      "my files are encrypted ransomware",
+      "virus attacked my computer",
+      "spyware on my phone",
+      "ransomware attack what to do",
+      "malware destroyed my data",
+      "I clicked a malicious link"
+    ],
+    "keywords": ["ransomware", "virus", "malware", "spyware", "encrypted", "infected", "CERT-In"]
+  },
+  {
+    "intent_label": "obscene_content",
+    "description": "User is asking about someone spreading pornographic or obscene content online, or child sexual abuse material.",
+    "example_queries": [
+      "someone is spreading obscene content online",
+      "pornographic material being shared on WhatsApp group",
+      "obscene video circulating on social media",
+      "child pornography reported what to do"
+    ],
+    "keywords": ["obscene", "pornography", "explicit", "video", "image", "child", "CSAM"]
+  },
+  {
+    "intent_label": "general_legal_query",
+    "description": "User is asking a general question about Indian cyber law, the IT Act, digital rights, or how to file a cybercrime complaint.",
+    "example_queries": [
+      "what is the IT Act 2000",
+      "how to report cybercrime in India",
+      "what is the cybercrime helpline number",
+      "what are my digital rights India",
+      "how to file FIR for cybercrime",
+      "what is CERT-In"
+    ],
+    "keywords": ["IT Act", "cybercrime", "law", "India", "complaint", "FIR", "CERT-In", "helpline", "rights"]
+  }
+]
