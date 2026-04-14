@@ -1,3 +1,7 @@
+
+
+Uploading Cyber Lex.mp4…
+
 # ⚖️ CyberLex - Indian Cyber Law RAG Assistant
 
 A complete Retrieval-Augmented Generation (RAG) system specifically focused on Indian Cyber Laws. The application enables users to ask questions related to cybercrime and receive highly accurate, structured answers powered by Google's Gemini, combined with authoritative local law retrieval to prevent LLM hallucinations.
