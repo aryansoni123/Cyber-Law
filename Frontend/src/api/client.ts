@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { API_BASE_URL } from '@/config/api'
 
 // Retrieve session ID from localStorage for every request
 function getSessionId(): string {
@@ -6,7 +7,7 @@ function getSessionId(): string {
 }
 
 export const apiClient = axios.create({
-  baseURL: 'http://localhost:8000',
+  baseURL: API_BASE_URL,
   timeout: 90_000,
   headers: {
     'Content-Type': 'application/json',

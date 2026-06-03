@@ -5,8 +5,7 @@ import { useChatStore } from '@/store/chatStore'
 import { useAuthStore } from '@/store/authStore'
 import { useUIStore }   from '@/store/uiStore'
 import type { QueryResponse } from '@/api/types'
-
-const API_BASE = 'http://localhost:8000'
+import { API_BASE_URL } from '@/config/api'
 
 export function ChatPage() {
   const { messages, addUserMessage, addAIPlaceholder, updateAIStream, finaliseAIStream } = useChatStore()
@@ -37,7 +36,7 @@ export function ChatPage() {
     let streamOk = false
 
     try {
-      const res = await fetch(`${API_BASE}/api/v1/query/stream`, {
+      const res = await fetch(`${API_BASE_URL}/api/v1/query/stream`, {
         method: 'POST', headers, body, signal,
       })
 
@@ -70,7 +69,7 @@ export function ChatPage() {
 
     // Fetch structured response
     try {
-      const qRes = await fetch(`${API_BASE}/api/v1/query`, {
+      const qRes = await fetch(`${API_BASE_URL}/api/v1/query`, {
         method: 'POST', headers, body, signal,
       })
       if (!qRes.ok) throw new Error(`HTTP ${qRes.status}`)
@@ -121,7 +120,7 @@ function offlineResponse(): QueryResponse {
   return {
     success: false,
     answer:
-      '**1. Identified Issue**\nUnable to connect to CyberLex backend at http://localhost:8000.\n\n' +
+      `**1. Identified Issue**\nUnable to connect to CyberLex backend at ${API_BASE_URL}.\n\n` +
       '**2. Applicable Laws**\nN/A — backend offline.\n\n' +
       '**3. Explanation**\nPlease ensure the FastAPI server is running with:\n`uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload`\n\n' +
       '**4. Punishment**\nN/A\n\n' +

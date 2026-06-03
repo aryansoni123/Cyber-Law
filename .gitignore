@@ -1,0 +1,41 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+Frontend/tsconfig.tsbuildinfo
+
+# Backend / Python
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/venv/
+backend/.venv/
+backend/env/
+backend/clg/
+backend/chroma_db/
+backend/cyberlaw_logs.db
+backend/*.db
+backend/data/processed/
+
+# Root-level generated / local files
+Data/
+clg/
+req.txt
+.DS_Store
+*.log
+logs/
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

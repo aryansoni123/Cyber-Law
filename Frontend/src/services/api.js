@@ -1,10 +1,11 @@
 import axios from 'axios';
+import { API_BASE_URL } from '../config/api';
 
-const API_BASE = 'http://localhost:8000/api/v1';
+const API_BASE = `${API_BASE_URL}/api/v1`;
 
 export const checkHealth = async () => {
   try {
-    const response = await axios.get(`http://localhost:8000/health`);
+    const response = await axios.get(`${API_BASE_URL}/health`);
     return response.data;
   } catch (error) {
     console.error("Health check failed:", error);
@@ -14,7 +15,7 @@ export const checkHealth = async () => {
 
 export const getHealthStats = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/health/stats`);
+      const response = await axios.get(`${API_BASE_URL}/health/stats`);
       return response.data;
     } catch (error) {
       console.error("Health stats failed:", error);

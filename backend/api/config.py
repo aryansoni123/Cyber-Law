@@ -15,10 +15,14 @@ API_RELOAD = os.getenv("API_RELOAD", "false").lower() == "true"
 API_WORKERS = int(os.getenv("API_WORKERS", "1"))
 
 # ─── CORS ────────────────────────────────────────────────────────────────────
-CORS_ORIGINS = os.getenv(
-    "CORS_ORIGINS",
-    "http://localhost:3000,http://localhost:8080,https://yourdomain.com"
-).split(",")
+CORS_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv(
+        "CORS_ORIGINS",
+        "http://localhost:3000,http://localhost:5173,http://localhost:8080",
+    ).split(",")
+    if origin.strip()
+]
 
 # ─── Auth ─────────────────────────────────────────────────────────────────────
 # Placeholder token-based auth. Replace with Firebase config in production.

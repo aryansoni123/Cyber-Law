@@ -5,8 +5,7 @@ import { useChatStore }   from '@/store/chatStore'
 import { useAuthStore }   from '@/store/authStore'
 import { useUIStore }     from '@/store/uiStore'
 import type { QueryResponse } from '@/api/types'
-
-const API_BASE = 'http://localhost:8000'
+import { API_BASE_URL } from '@/config/api'
 
 export function ChatView() {
   const {
@@ -43,7 +42,7 @@ export function ChatView() {
     // ── Try streaming first ─────────────────────────────────────────────
     let streamedOk = false
     try {
-      const res = await fetch(`${API_BASE}/api/v1/query/stream`, {
+      const res = await fetch(`${API_BASE_URL}/api/v1/query/stream`, {
         method: 'POST', headers, body, signal,
       })
 
@@ -109,7 +108,7 @@ export function ChatView() {
       if (structured) {
         finaliseAIStream(placeholderId, structured)
       } else {
-        showToast('Backend connection failed. Is the server running on :8000?')
+        showToast(`Backend connection failed. Is the server running at ${API_BASE_URL}?`)
         finaliseAIStream(placeholderId, offlineResponse())
       }
     }
@@ -157,7 +156,7 @@ async function fetchFull(
   headers: Record<string, string>,
 ): Promise<QueryResponse | null> {
   try {
-    const res = await fetch('http://localhost:8000/api/v1/query', {
+    const res = await fetch(`${API_BASE_URL}/api/v1/query`, {
       method: 'POST',
       headers,
       body: JSON.stringify({ query, session_id: sessionId, top_k: 5 }),
@@ -175,7 +174,7 @@ function offlineResponse(): QueryResponse {
   return {
     success: false,
     answer:
-      '**1. Identified Issue**\nUnable to connect to CyberLex backend at http://localhost:8000.\n\n' +
+      `**1. Identified Issue**\nUnable to connect to CyberLex backend at ${API_BASE_URL}.\n\n` +
       '**2. Applicable Laws**\nN/A — backend offline.\n\n' +
       '**3. Explanation**\nPlease ensure the FastAPI server is running.\n\n' +
       '**4. Punishment**\nN/A\n\n' +

@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { Menu, Scale, Wifi, WifiOff } from 'lucide-react'
 import { useUIStore } from '@/store/uiStore'
 import { usePing } from '@/api/queries'
+import { API_BASE_URL } from '@/config/api'
 
 export function Topbar() {
   const { toggleSidebar } = useUIStore()
@@ -13,7 +14,7 @@ export function Topbar() {
     <>
       {isError && !isFetching && (
         <div className="offline-banner" role="alert">
-          Backend Offline — responses require a running server at localhost:8000
+          Backend Offline — responses require a running server at {API_BASE_URL}
         </div>
       )}
       <header

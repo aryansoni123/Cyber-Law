@@ -116,3 +116,7 @@ The RAG database can be extended locally using the built-in ingestion tools. It 
 # Example: Adding a new scanned court order document automatically processed via Tessearact OCR.
 python scripts/ingest.py --pdf /path/to/order.pdf --type real_case
 ```
+
+## 🚀 Deployment
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for the exact Vercel + Render setup, including the required environment variables.
